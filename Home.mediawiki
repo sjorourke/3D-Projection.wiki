@@ -1,4 +1,1 @@
-<div class="toccolours mw-collapsible mw-collapsed">
-This text is not collapsible; but the next is collapsible and hidden by default:
-<div class="mw-collapsible-content">{{Lorem}}</div>
-</div>
+ 
