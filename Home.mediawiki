@@ -1,0 +1,3 @@
+<div class="w-collapsible" style="width:40em">
+This text is collapsible. {{Lorem}}
+</div>
